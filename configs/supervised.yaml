@@ -1,0 +1,5 @@
+# Supervised training overrides
+supervised_epochs: 10
+supervised_batch_size: 1024
+supervised_lr: 0.1
+data_dir: data/processed

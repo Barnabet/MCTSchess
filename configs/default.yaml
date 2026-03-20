@@ -1,0 +1,45 @@
+# Default configuration for RL Chess engine
+
+# Model architecture
+input_planes: 21
+num_blocks: 12
+channels: 192
+policy_planes: 73
+policy_size: 4672
+
+# Supervised training
+supervised_lr: 0.1
+supervised_batch_size: 1024
+supervised_epochs: 10
+supervised_weight_decay: 0.0001
+supervised_momentum: 0.9
+supervised_lr_milestones: [3, 6, 8]
+supervised_lr_gamma: 0.1
+value_loss_weight: 1.0
+
+# MCTS
+num_simulations: 800
+c_puct: 2.5
+dirichlet_alpha: 0.3
+dirichlet_epsilon: 0.25
+temperature_threshold: 30
+
+# Self-play
+selfplay_games_per_iteration: 100
+selfplay_training_epochs: 5
+selfplay_lr: 0.001
+selfplay_batch_size: 512
+replay_buffer_size: 500000
+arena_games: 100
+acceptance_threshold: 0.55
+
+# Hardware
+device: cuda
+num_workers: 4
+use_amp: true
+grad_clip_norm: 1.0
+
+# Paths
+data_dir: data/processed
+checkpoint_dir: checkpoints
+log_dir: logs

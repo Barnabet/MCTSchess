@@ -1,0 +1,8 @@
+# Self-play training overrides
+num_simulations: 800
+selfplay_games_per_iteration: 100
+selfplay_training_epochs: 5
+selfplay_lr: 0.01
+selfplay_batch_size: 512
+replay_buffer_size: 500000
+arena_games: 100

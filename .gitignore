@@ -1,0 +1,26 @@
+# Checkpoints & training artifacts
+checkpoints/
+logs/
+data/
+
+# Compiled extensions (platform-specific, rebuild from source)
+*.so
+
+# Vendored C++ chess library (clone separately: https://github.com/Disservin/chess-library)
+ext/chess-library/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

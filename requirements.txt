@@ -1,0 +1,7 @@
+torch>=2.4
+python-chess>=1.10
+numpy>=1.24
+pyyaml>=6.0
+tensorboard>=2.14
+zstandard>=0.22
+tqdm>=4.65
